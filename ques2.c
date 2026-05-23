@@ -8,7 +8,7 @@ struct patient{
    char treatment_status[20];
    struct patient *next;
    
-}*head=NULL,*tail=NULL;
+}*head=NULL;
 
 
 void add_patient()
